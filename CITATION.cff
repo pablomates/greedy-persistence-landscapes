@@ -13,9 +13,10 @@ authors:
     orcid: "https://orcid.org/0000-0001-7685-0886"
   - family-names: "Falcó"
     given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0001-6225-0935"
   - family-names: "Mondéjar"
     given-names: "Diego"
-    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+    orcid: "https://orcid.org/0000-0002-2843-3161"
 preferred-citation:
   type: article
   title: "Greedy approximation of aggregate persistence landscapes: optimal rates and stability"
