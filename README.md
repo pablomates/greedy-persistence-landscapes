@@ -6,7 +6,7 @@ Code and numerical results for the article
 
 The aggregate landscape of a persistence diagram, the sum of all its landscape layers, equals the sum of the tent functions of its bars. This repository implements greedy approximation of aggregate landscapes over tent dictionaries and reproduces every table and figure of the article.
 
-Repository: https://github.com/pablomates/greedy-persistence-landscapes. The version used in the article is release [v1.0](https://github.com/pablomates/greedy-persistence-landscapes/releases/tag/v1.0).
+Repository: https://github.com/pablomates/greedy-persistence-landscapes. The version used in the article is tag [v1.0](https://github.com/pablomates/greedy-persistence-landscapes/tree/v1.0).
 
 <!-- To do: add the article DOI once available (and, optionally, a Zenodo DOI badge). -->
 
