@@ -2,7 +2,7 @@
 
 Code and numerical results for the article
 
-> P. M. Berná, A. Falcó and D. Mondéjar, *Greedy approximation of aggregate persistence landscapes: optimal rates and stability*. Submitted to *Computational and Applied Mathematics*.
+> P. M. Berná, A. Falcó and D. Mondéjar, *Greedy approximation of aggregate persistence landscapes: optimal rates and stability*.
 
 The aggregate landscape of a persistence diagram, the sum of all its landscape layers, equals the sum of the tent functions of its bars. This repository implements greedy approximation of aggregate landscapes over tent dictionaries and reproduces every table and figure of the article.
 
