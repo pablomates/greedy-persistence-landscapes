@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Greedy approximation of aggregate persistence landscapes: code and results"
+type: software
+license: MIT
+repository-code: "https://github.com/pablomates/greedy-persistence-landscapes"
+version: "1.0"
+date-released: "2026-12-19"
+# doi: add a Zenodo DOI here if the code is archived later.
+authors:
+  - family-names: "Berná"
+    given-names: "Pablo M."
+    orcid: "https://orcid.org/0000-0001-7685-0886"
+  - family-names: "Mondéjar"
+    given-names: "Diego"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+preferred-citation:
+  type: article
+  title: "Greedy approximation of aggregate persistence landscapes: optimal rates and stability"
+  authors:
+    - family-names: "Berná"
+      given-names: "Pablo M."
+    - family-names: "Mondéjar"
+      given-names: "Diego"
+  journal: "Computational and Applied Mathematics"
+  status: submitted
+  year: 2026

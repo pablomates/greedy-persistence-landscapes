@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data and caches (regenerated or downloaded; see REPRODUCTION.md)
+code/mnist.pkl.gz
+code/mnist.pkl.part
+code/cache/
+
+# Diagnostic plots written by the experiments
+results/diagnostics/
+
+# Figures are regenerated as PDF and EPS; only the PDFs are tracked
+figures/*.eps
+
+# System files
+.DS_Store
