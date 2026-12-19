@@ -11,6 +11,8 @@ authors:
   - family-names: "Berná"
     given-names: "Pablo M."
     orcid: "https://orcid.org/0000-0001-7685-0886"
+  - family-names: "Falcó"
+    given-names: "Antonio"
   - family-names: "Mondéjar"
     given-names: "Diego"
     # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
@@ -20,6 +22,8 @@ preferred-citation:
   authors:
     - family-names: "Berná"
       given-names: "Pablo M."
+    - family-names: "Falcó"
+      given-names: "Antonio"
     - family-names: "Mondéjar"
       given-names: "Diego"
   journal: "Computational and Applied Mathematics"
