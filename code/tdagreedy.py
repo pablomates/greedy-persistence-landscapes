@@ -2,7 +2,7 @@
 
 Core library accompanying the paper
   "Greedy approximation of aggregate persistence landscapes:
-   optimal rates and stability"  (P. M. Berna, D. Mondejar).
+   optimal rates and stability"  (P. M. Berna, A. Falco, D. Mondejar).
 
 Conventions
 -----------

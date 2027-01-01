@@ -4,8 +4,8 @@ title: "Greedy approximation of aggregate persistence landscapes: code and resul
 type: software
 license: MIT
 repository-code: "https://github.com/pablomates/greedy-persistence-landscapes"
-version: "1.0"
-date-released: "2026-12-19"
+version: "1.1"
+date-released: "2027-01-01"
 # doi: add a Zenodo DOI here if the code is archived later.
 authors:
   - family-names: "Berná"
